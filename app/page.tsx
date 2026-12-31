@@ -19,7 +19,7 @@ const Homepage = () => {
 
   const phrases = [
     "4th year CS student at ESI Algiers",
-    "Software and Ai engineer",
+    "Software & Ai engineer",
     "full stack web developer",
     "Freelancer",
   ];
