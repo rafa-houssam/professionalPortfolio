@@ -18,9 +18,9 @@ const Homepage = () => {
   const imageRef = useRef<HTMLDivElement | null>(null);
 
   const phrases = [
-    "3rd year CS student at ESI Algiers",
-    "Full-stack Web Developer",
-    "AI Enthusiast",
+    "4th year CS student at ESI Algiers",
+    "Software and Ai engineer",
+    "full stack web developer",
     "Freelancer",
   ];
 
